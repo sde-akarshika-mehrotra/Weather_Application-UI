@@ -11,7 +11,7 @@
 <body>
     <div class="card">
         <div class="search">
-            <input type="text" placeholder="Enter city here" spellcheck="false"/>
+            <input type="text" placeholder="Enter city here" spellcheck="false" />
             <button><img src="https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-9.png"></button>
         </div>
         <div class="error">
@@ -44,7 +44,7 @@
 
 
     <script>
-        const apiKey = "dd973c41ef3c217c5cfb59623a7717a2";
+        const apiKey = import.meta.env.VITE_API_KEY;
         const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
 
         const searchBox = document.querySelector(".search input");
